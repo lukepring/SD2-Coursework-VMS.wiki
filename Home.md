@@ -1,3 +1,6 @@
-All the pages are in the side bar ----------->
+# Planning
 
-🥳
+* [Database Template](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Database-Template)
+* [Classes Plan](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Classes-Plan)
+* [Flowcharts](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Flowcharts)
+* [Input Format Plan](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Input-Format-Plan)
