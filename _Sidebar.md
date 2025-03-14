@@ -6,3 +6,7 @@
 * [Classes Plan](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Classes-Plan)
 * [Flowcharts](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Flowcharts)
 * [Input Format Plan](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Input-Format-Plan)
+
+# Documentation
+
+_Coming soon_
