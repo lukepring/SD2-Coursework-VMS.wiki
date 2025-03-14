@@ -1,6 +1,6 @@
 ## Appointments
 
-Expected Input: The user will be prompted as part of the constructor function of each apppointment class instance, for each column.
+**Expected Input**: The user will be prompted as part of the constructor function of each apppointment class instance, for each column.
 
 **Date**: A string (e.g. "14-03-2025") Matching the date format
 
