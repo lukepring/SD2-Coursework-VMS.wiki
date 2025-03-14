@@ -1,1 +1,3 @@
-Welcome to the SD2-Coursework-VMS wiki!
+All the pages are in the side bar ----------->
+
+🥳
