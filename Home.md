@@ -1,3 +1,12 @@
+# Welcome!
+This project was created by Luke Pring, Jack Turner and Richard Akole at the University of Roehampton London for our Software Development 2 Module.
+### Features
+* Use Object Oriented Programming principles, including including header files and use of classes.
+* Detailed planning prior to writing any code.
+* Robust code with error handling and input validation.
+<img src="https://cdn.lukepring.co.uk/uor/Logo.webp" alt="alt text" width="300"/>
+
+
 # Planning
 
 * [Database Template](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Database-Template)
