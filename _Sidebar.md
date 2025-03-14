@@ -1,4 +1,4 @@
-* [https://github.com/lukepring/SD2-Coursework-VMS/wiki](Home)
+* [Home](https://github.com/lukepring/SD2-Coursework-VMS/wiki)
 
 # Planning
 
