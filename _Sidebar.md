@@ -1,3 +1,5 @@
+* [https://github.com/lukepring/SD2-Coursework-VMS/wiki](Home)
+
 # Planning
 
 * [Database Template](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Database-Template)
