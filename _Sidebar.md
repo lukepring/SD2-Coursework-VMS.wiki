@@ -11,5 +11,4 @@
 
 # Documentation
 
-_Coming soon_
-
+* [File Structure](https://github.com/lukepring/SD2-Coursework-VMS/wiki/File-Structure)
