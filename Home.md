@@ -17,3 +17,4 @@ This project was created by Luke Pring, Jack Turner and Richard Akole at the Uni
 # Documentation
 
 * [File Structure](https://github.com/lukepring/SD2-Coursework-VMS/wiki/File-Structure)
+* [Working with the Database](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Working-with-the-Database)
