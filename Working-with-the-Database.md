@@ -18,10 +18,20 @@ The table parameter is made easy with a set of short options for each table. It 
 ### Valid strings
 * `pets` - Pet Management
 * `owners` - Owner Management
-* `appointments` - Appointment Table
+* `appointments` - Appointment Management
 * `staff` - Staff Management
 
 ## getData
 This function is used to retrieve data from the database. 
 
-The `table`
+The data is returned as a `<vector>`. A single value from the table can be referenced simply.
+
+
+***
+
+
+**Example**: `std::cout << VMSDatabase.getData("pets")[0][1];`
+
+**Explanation**: Print the second value (Pet Name) from the first record in the Pet Management table.
+
+**Result**: `Bob`
