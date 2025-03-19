@@ -2,6 +2,8 @@ To access data stored in the database, the `VMSDatabase` class can be used.
 
 The class was made to speed up development by simplifying database connection. It uses the Sqlite3 library.
 
+**Warning: _Ensure you link `libsqlite3` in the linker or the build will fail._**
+
 An instance of this class is already initialised at the top of the `main.cpp` file. (`VMSDatabase VMSDatabase;`)
 
 ## Functions
