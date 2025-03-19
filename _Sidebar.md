@@ -1,4 +1,4 @@
-# SD2-Coursework-VMS
+# Veterinary Management System in C++ with OOP Principles
 
 * [Home](https://github.com/lukepring/SD2-Coursework-VMS/wiki)
 
