@@ -1,4 +1,4 @@
-To access data stored in the database, the `VMSDatabase` class.
+To access data stored in the database, the `VMSDatabase` class can be used.
 
 An instance of this class is already initialised at the top of the `main.cpp` file. (`VMSDatabase VMSDatabase;`)
 
