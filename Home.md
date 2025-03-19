@@ -6,6 +6,7 @@ This project was created by Luke Pring, Jack Turner and Richard Akole at the Uni
 * Robust code with error handling and input validation.
 <img src="https://cdn.lukepring.co.uk/uor/Logo.webp" alt="alt text" width="300"/>
 
+**Ensure you link `libsqlite3` in the linker or the build will fail.**
 
 # Planning
 
