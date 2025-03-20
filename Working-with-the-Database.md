@@ -11,7 +11,7 @@ An instance of this class is already initialised at the top of the `main.cpp` fi
 | Function Name  | Example | Available |
 | ------------- | ------------- | ------------- |
 | getData(table) | `VMSDatabase.getData("pets");` | ✅ |
-| printTable(table) | `VMSDatabase.printTable("pets");` | ❌ |
+| printTable(table) | `VMSDatabase.printTable("pets");` | ✅ |
 | addRecord(table, data)  | `VMSDatabase.addRecord("pets", {"Bob", "Pug", "3", "Has asthma", "1", "1"});` | ❌ |
 | deleteRecord(table, id) | `VMSDatabase.deleteRecord("pets", "1")` | ❌ |
 
@@ -30,12 +30,18 @@ This function is used to retrieve data from the database.
 
 The data is returned as a `<vector>`. A single value from the table can be referenced simply.
 
-
-***
-
-
 **Example**: `std::cout << VMSDatabase.getData("pets")[0][1];`
 
 **Explanation**: Print the second value (Pet Name) from the first record in the Pet Management table.
 
 **Result**: `Bob`
+
+## printTable
+
+This function can be used to quickly display the contents of a database table to the user. It's not as well formatted as I'd like but it works.
+
+**Example**: `VMSDatabase.printTable("owners");`
+
+**Explanation**: Print a table of the data from Owner Management to the console.
+
+**Result**: [table]
