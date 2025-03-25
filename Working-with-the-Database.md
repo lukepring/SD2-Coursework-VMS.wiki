@@ -13,7 +13,7 @@ An instance of this class is already initialised at the top of the `main.cpp` fi
 | getData(table) | `VMSDatabase.getData("pets");` | ✅ |
 | printTable(table) | `VMSDatabase.printTable("pets");` | ✅ |
 | addRecord(table, data)  | `VMSDatabase.addRecord("pets", {"Bob", "Pug", "3", "Has asthma", "1", "1"});` | ✅ |
-| deleteRecord(table, id) | `VMSDatabase.deleteRecord("pets", 1)` | ❌ |
+| deleteRecord(table, id) | `VMSDatabase.deleteRecord("pets", 1)` | ✅ |
 
 ## Table parameter
 
@@ -55,3 +55,13 @@ This function can be used to add a record to any table. The two parameters are t
 **Explanation**: Add a record to the Pet Management table with the values Bob, Pug, 3, Has asthma, 1 and 1. 
 
 **Result**: This record is added and saved to the database.
+
+## deleteRecord
+
+This function can be used to remove a record from any table. The two parameters are the table to change, and an int ID of the record to delete.
+
+**Example**: `VMSDatabase.deleteRecord("owners", 5);`
+
+**Explanation**: Remove the owner record from the database with the OwnerID of 5.
+
+**Result**: This record is deleted if existing. If not, a warning is logged to the console.
