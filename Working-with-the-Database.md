@@ -13,7 +13,7 @@ An instance of this class is already initialised at the top of the `main.cpp` fi
 | getData(table) | `VMSDatabase.getData("pets");` | ✅ |
 | printTable(table) | `VMSDatabase.printTable("pets");` | ✅ |
 | addRecord(table, data)  | `VMSDatabase.addRecord("pets", {"Bob", "Pug", "3", "Has asthma", "1", "1"});` | ✅ |
-| deleteRecord(table, id) | `VMSDatabase.deleteRecord("pets", "1")` | ❌ |
+| deleteRecord(table, id) | `VMSDatabase.deleteRecord("pets", 1)` | ❌ |
 
 ## Table parameter
 
