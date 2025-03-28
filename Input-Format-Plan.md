@@ -41,3 +41,20 @@
 **Email:** A string (e.g., "johndoe@example.com"). Must follow a valid email format (example@domain.com).
 
 **Owner ID:** A unique numeric identifier assigned to each owner (e.g., "1001"). Auto-generated or manually entered.
+
+## User Roles
+
+**Expected Input:**
+
+The system will prompt the user to input their login credentials and select a user role. each user role will determine the level of access and permissions within the system.
+
+Username: A string (e.g., "drsmith"). Should only contain letters and numbers. No spaces or special characters.
+
+Password: A string (e.g., "Roe123"). Must be at least 4 characters long.
+
+Role selection: An interger (e.g., 1,2, 04 3).
+
+for veterinarian
+for admin
+for staff
+Input must maych one of the valid role options.
