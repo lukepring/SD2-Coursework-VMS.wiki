@@ -54,7 +54,4 @@ Password: A string (e.g., "Roe123"). Must be at least 4 characters long.
 
 Role selection: An integer (e.g., 1,2, 04 3).
 
-For veterinarian
-For admin
-For staff
-Input must maych one of the valid role options.
+For veterinarian, for admin, for staff input must match one of the valid role options.
