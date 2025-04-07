@@ -13,3 +13,4 @@
 
 * [File Structure](https://github.com/lukepring/SD2-Coursework-VMS/wiki/File-Structure)
 * [Working with the Database](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Working-with-the-Database)
+* [Pet Module Documentation](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Pet-Module-Documentation)
