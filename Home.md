@@ -1,5 +1,5 @@
 # Welcome!
-This project was created by Luke Pring, Jack Turner and Richard Akole at the University of Roehampton London for our Software Development 2 Module.
+This project was created by Luke Pring, Jack Turner, Richard Akole and Oluwatobi Obafemi at the University of Roehampton London for our Software Development 2 Module.
 ### Features
 * Use Object Oriented Programming principles, including including header files and use of classes.
 * Detailed planning prior to writing any code.
