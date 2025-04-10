@@ -1,0 +1,1 @@
+The owner.cpp and owner.cpp files from the Owner Management module of the Veterinary Management System (VMS). This module handles all operations related to owner records, including creation, viewing, updating, search, filtering and import/export.
