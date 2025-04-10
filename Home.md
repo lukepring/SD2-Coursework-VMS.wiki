@@ -21,4 +21,4 @@ This project was created by Luke Pring, Jack Turner, Richard Akole and Oluwatobi
 * [Working with the Database](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Working-with-the-Database)
 * [Database Sample Data](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Database-Sample-Data)
 * [Pet Module Documentation](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Pet-Module-Documentation)
-* [Appointment Module Documentation](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Appointment-Module-Documentation)
+* [Appointments Module Documentation](https://github.com/lukepring/SD2-Coursework-VMS/wiki/Appointments-Module-Documentation)
